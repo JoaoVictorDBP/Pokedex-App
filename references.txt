@@ -1,0 +1,39 @@
+# Tutorial de React Native
+https://www.youtube.com/watch?v=7uGjAMhI8G4&list=LL&index=4
+https://react.dev/reference/react/useState
+https://reactnative.dev/docs/network
+https://react.dev/reference/react/useEffect
+
+# React Native Navegation
+https://reactnavigation.org/docs/params/
+
+# Revisão de textinput
+https://reactnative.dev/docs/textinput
+
+# Pegar os dados dos pokemons
+https://pokeapi.co/docs/v2
+https://medium.com/@sergio13prez/fetching-them-all-poke-api-62ca580981a2
+
+# Pegar imagens dos pokemons
+https://www.w3schools.com/jsref/jsref_split.asp
+
+# Mudar .map para Flat List
+https://reactnative.dev/docs/flatlist
+
+# Componentes de estilização
+https://react.dev/reference/react-dom/components/style
+
+# Funcionamento dos cards
+https://reactnative.dev/docs/touchableopacity
+https://reactnative.dev/docs/navigation
+
+# Styled-components
+https://styled-components.com/docs/basics
+https://styled-components.com/docs/basics#react-native
+
+# Fontes em React Native (não consegui aplicar novas fontes)
+https://docs.expo.dev/develop/user-interface/fonts/
+
+# Botão 'Share'
+https://reactnative.dev/docs/share
+https://blog.logrocket.com/sharing-content-react-native-apps-using-react-native-share/
